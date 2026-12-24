@@ -71,3 +71,7 @@ live there. Theme tokens (colors, fonts) are in `src/app/globals.css`.
 
 See [`docs/2026-06-11-clipforge-lemonsqueezy-design.md`](./docs/2026-06-11-clipforge-lemonsqueezy-design.md)
 for the spec this was built from.
+
+---
+
+Built by [Mohamed Gado](https://www.mohamedgado.com) ([project page](https://www.mohamedgado.com/projects/clipforge)).
